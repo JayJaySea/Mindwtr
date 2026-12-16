@@ -140,6 +140,7 @@ pkgs.rustPlatform.buildRustPackage {
     pkgs.gtk3
     pkgs.libsoup_3
     pkgs.openssl
+    pkgs.sqlite
     pkgs.webkitgtk_4_1
     pkgs.glib-networking # TLS for the webview / HTTPS endpoints
     pkgs.libayatana-appindicator # tray icon
