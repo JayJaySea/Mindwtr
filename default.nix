@@ -38,7 +38,7 @@ let
   )).version;
 
   # --- Fill this in (see header) -----------------------------------------
-  nodeModulesHash = "sha256-+Uf6I1kDsBrrQPoWKmPTzvAZbK/EIfynOzGXaVeUhI0=";
+  nodeModulesHash = "sha256-tt0ovJWYLtl8LM6mSoSCmXgmobbVZ9l6cG0fE/JTbaQ=";
   # -----------------------------------------------------------------------
 
   # Bun workspace dependencies as a fixed-output derivation. Upstream pins
